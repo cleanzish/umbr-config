@@ -1,0 +1,53 @@
+
+[animation]
+enabled = true
+duration_ms = 220
+curve = "ease-out"
+
+[animation.windows_in]
+enabled = true
+style = "zoom"
+duration_ms = 220
+
+[animation.windows_out]
+enabled = true
+style = "fade"
+duration_ms = 180
+
+[animation.windows_minimize]
+enabled = true
+duration_ms = 180
+
+[animation.windows_move]
+enabled = true
+duration_ms = 200
+
+[animation.windows_resize]
+enabled = true
+duration_ms = 160
+
+[animation.windows_opacity]
+enabled = true
+duration_ms = 180
+
+[animation.workspaces]
+enabled = true
+style = "slide"
+duration_ms = 260
+
+[animation.overview]
+enabled = true
+duration_ms = 220
+
+[animation.dialogs]
+enabled = true
+duration_ms = 180
+
+[animation.windows_drag]
+physics = true
+stiffness = 90.0
+damping = 12.0
+coupling = 100.0
+pointer_response = 2.0
+max_displacement_px = 120.0
+settle_after_pause_s = 0.25

@@ -1,0 +1,31 @@
+[input.keyboard]
+layout = "us, ru, ua"
+options = "grp:alt_shift_toggle"
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+accel_profile = "flat"
+click_method = "clickfinger"
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false
+refocus_raises = true
+
+[input.cursor]
+follows_focus = false
+hardware_cursor = true
+hide_on_touch = true
+hide_timeout_ms = 0
+hide_when_typing = false
+size = 24
+theme = "Graphite-dark-cursors"
+warp_on_open = false
+
+[input.mouse]
+accel_profile = "flat"
+left_handed = false
+natural_scroll = false
+sensitivity = 0.0
+scroll_factor = 1.0

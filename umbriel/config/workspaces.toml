@@ -1,0 +1,8 @@
+
+[workspaces]
+back_and_forth = true
+cross_output_switch = "focus"
+empty_above = false
+
+[output.DP-2]
+workspaces = 9

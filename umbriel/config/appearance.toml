@@ -1,0 +1,24 @@
+
+[appearance]
+border_width = 2
+corner_radius = 10
+drag_opacity = 0.75
+opaque_fullscreen = true
+prefer_no_csd = true
+
+[appearance.blur]
+enabled = true
+client_requests = true
+optimized = true
+passes = 2
+radius = 5
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+
+[appearance.shadow]
+enabled = true
+offset_x = 2
+offset_y = 2
+softness = 10

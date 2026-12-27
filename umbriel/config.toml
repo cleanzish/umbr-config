@@ -1,0 +1,11 @@
+[include]
+files = [
+  "config/input.toml",
+  "config/layout.toml",
+  "config/appearance.toml",
+  "config/colors.toml",
+  "config/autostart.toml",
+  "config/keybinds.toml",
+  "config/animation.toml",
+  "config/workspaces.toml",
+]

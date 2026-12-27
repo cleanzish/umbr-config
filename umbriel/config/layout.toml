@@ -1,0 +1,12 @@
+
+[layout]
+mode = "dwindle"
+gap = 8
+
+[layout.dwindle]
+preserve_split = true
+new_toward_cursor = true
+
+[appearance]
+border_width = 0
+outer_border_width = 0
